@@ -1,1 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="110" viewBox="0 0 560 110"><style>.v0{opacity:0;animation:v0 16s steps(1) infinite}@keyframes v0{0%{opacity:0}0.00%{opacity:1}25.00%{opacity:0}}.m0{animation:m0 16s linear infinite}@keyframes m0{0%,0.00%{transform:translateX(0)}12.50%,100%{transform:translateX(308px)}}.v1{opacity:0;animation:v1 16s steps(1) infinite}@keyframes v1{0%{opacity:0}25.00%{opacity:1}50.00%{opacity:0}}.m1{animation:m1 16s linear infinite}@keyframes m1{0%,25.00%{transform:translateX(0)}37.50%,100%{transform:translateX(258px)}}.v2{opacity:0;animation:v2 16s steps(1) infinite}@keyframes v2{0%{opacity:0}50.00%{opacity:1}75.00%{opacity:0}}.m2{animation:m2 16s linear infinite}@keyframes m2{0%,50.00%{transform:translateX(0)}62.50%,100%{transform:translateX(447px)}}.v3{opacity:0;animation:v3 16s steps(1) infinite}@keyframes v3{0%{opacity:0}75.00%{opacity:1}100.00%{opacity:0}}.m3{animation:m3 16s linear infinite}@keyframes m3{0%,75.00%{transform:translateX(0)}87.50%,100%{transform:translateX(258px)}}.cur{animation:cu 1s steps(1) infinite}@keyframes cu{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="tb" x1="0" x2="1"><stop offset="0" stop-color="#7B3FBF"/><stop offset="1" stop-color="#FF4FA3"/></linearGradient></defs><rect x="0" y="0" width="560" height="110" fill="#F7C4E4"/><path d="M0 110V0H560" stroke="#FFF0FA" stroke-width="3" fill="none"/><path d="M0 110H560V0" stroke="#5A1E5E" stroke-width="3" fill="none"/><rect x="5" y="5" width="550" height="26" fill="url(#tb)"/><text x="14" y="23" fill="#fff" font-size="15" font-weight="700" style="font-family:Tahoma,'MS Sans Serif',Verdana,sans-serif">command.com</text><rect x="530" y="9" width="20" height="18" fill="#F7C4E4"/><path d="M530 27V9H550" stroke="#FFF0FA" stroke-width="3" fill="none"/><path d="M530 27H550V9" stroke="#5A1E5E" stroke-width="3" fill="none"/><path d="M536 14l8 8M544 14l-8 8" stroke="#3B0A45" stroke-width="2.5"/><rect x="8" y="36" width="544" height="66" fill="#3B0A45"/><text x="24" y="81" fill="#FF4FA3" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">C:\&gt;</text><g class="v0"><text x="80" y="81" fill="#FF9ED2" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">teaching teens recursion</text><g class="m0"><rect x="78" y="56" width="328" height="34" fill="#3B0A45"/><rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/></g></g><g class="v1"><text x="80" y="81" fill="#6FE3FF" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">training YOLO models</text><g class="m1"><rect x="78" y="56" width="278" height="34" fill="#3B0A45"/><rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/></g></g><g class="v2"><text x="80" y="81" fill="#FFF07A" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">building robots that go vroom vroom</text><g class="m2"><rect x="78" y="56" width="467" height="34" fill="#3B0A45"/><rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/></g></g><g class="v3"><text x="80" y="81" fill="#8CF5D2" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">building ByteForge &#9829;</text><g class="m3"><rect x="78" y="56" width="278" height="34" fill="#3B0A45"/><rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/></g></g></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="110" viewBox="0 0 560 110">
+<style>
+.v0{opacity:0;animation:v0 20s steps(1) infinite}
+@keyframes v0{0%,0%{opacity:1}20%,100%{opacity:0}}
+.m0{animation:m0 20s linear infinite}
+@keyframes m0{0%,0%{transform:translateX(0)}10%,100%{transform:translateX(308px)}}
+
+.v1{opacity:0;animation:v1 20s steps(1) infinite}
+@keyframes v1{0%{opacity:0}20%{opacity:1}40%{opacity:0}}
+.m1{animation:m1 20s linear infinite}
+@keyframes m1{0%,20%{transform:translateX(0)}30%,100%{transform:translateX(258px)}}
+
+.v2{opacity:0;animation:v2 20s steps(1) infinite}
+@keyframes v2{0%{opacity:0}40%{opacity:1}60%{opacity:0}}
+.m2{animation:m2 20s linear infinite}
+@keyframes m2{0%,40%{transform:translateX(0)}50%,100%{transform:translateX(447px)}}
+
+.v3{opacity:0;animation:v3 20s steps(1) infinite}
+@keyframes v3{0%{opacity:0}60%{opacity:1}80%{opacity:0}}
+.m3{animation:m3 20s linear infinite}
+@keyframes m3{0%,60%{transform:translateX(0)}70%,100%{transform:translateX(258px)}}
+
+.v4{opacity:0;animation:v4 20s steps(1) infinite}
+@keyframes v4{0%{opacity:0}80%{opacity:1}100%{opacity:0}}
+.m4{animation:m4 20s linear infinite}
+@keyframes m4{0%,80%{transform:translateX(0)}90%,100%{transform:translateX(328px)}}
+
+.cur{animation:cu 1s steps(1) infinite}
+@keyframes cu{50%{opacity:0}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<defs>
+<linearGradient id="tb" x1="0" x2="1">
+<stop offset="0" stop-color="#7B3FBF"/>
+<stop offset="1" stop-color="#FF4FA3"/>
+</linearGradient>
+</defs>
+
+<rect x="0" y="0" width="560" height="110" fill="#F7C4E4"/>
+<path d="M0 110V0H560" stroke="#FFF0FA" stroke-width="3" fill="none"/>
+<path d="M0 110H560V0" stroke="#5A1E5E" stroke-width="3" fill="none"/>
+
+<rect x="5" y="5" width="550" height="26" fill="url(#tb)"/>
+<text x="14" y="23" fill="#fff" font-size="15" font-weight="700" style="font-family:Tahoma,'MS Sans Serif',Verdana,sans-serif">command.com</text>
+
+<rect x="530" y="9" width="20" height="18" fill="#F7C4E4"/>
+<path d="M530 27V9H550" stroke="#FFF0FA" stroke-width="3" fill="none"/>
+<path d="M530 27H550V9" stroke="#5A1E5E" stroke-width="3" fill="none"/>
+<path d="M536 14l8 8M544 14l-8 8" stroke="#3B0A45" stroke-width="2.5"/>
+
+<rect x="8" y="36" width="544" height="66" fill="#3B0A45"/>
+
+<text x="24" y="81" fill="#FF4FA3" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">C:\&gt;</text>
+
+<g class="v0">
+<text x="80" y="81" fill="#FF9ED2" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">teaching teens recursion</text>
+<g class="m0">
+<rect x="78" y="56" width="328" height="34" fill="#3B0A45"/>
+<rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/>
+</g>
+</g>
+
+<g class="v1">
+<text x="80" y="81" fill="#6FE3FF" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">training YOLO models</text>
+<g class="m1">
+<rect x="78" y="56" width="278" height="34" fill="#3B0A45"/>
+<rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/>
+</g>
+</g>
+
+<g class="v2">
+<text x="80" y="81" fill="#FFF07A" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">building robots that go vroom vroom</text>
+<g class="m2">
+<rect x="78" y="56" width="467" height="34" fill="#3B0A45"/>
+<rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/>
+</g>
+</g>
+
+<g class="v3">
+<text x="80" y="81" fill="#8CF5D2" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">building ByteForge &#9829;</text>
+<g class="m3">
+<rect x="78" y="56" width="278" height="34" fill="#3B0A45"/>
+<rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/>
+</g>
+</g>
+
+<g class="v4">
+<text x="80" y="81" fill="#FF9ED2" font-size="21" font-weight="700" style="font-family:'Courier New',Courier,monospace">training AI &amp; students</text>
+<g class="m4">
+<rect x="78" y="56" width="328" height="34" fill="#3B0A45"/>
+<rect x="78" y="60" width="12" height="26" fill="#FF4FA3" class="cur"/>
+</g>
+</g>
+
+</svg>
