@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="C:\> teaching teens recursion · training YOLO models · building robots that go vroom vroom · building ByteForge" width="65%">
+  <img src="assets/typing.svg" alt="C:\> teaching teens recursion · training YOLO models · building robots that go vroom vroom · building ByteForge . teach machines and humans" width="65%">
 </p>
 
 ### hey there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26">
